@@ -1,4 +1,3 @@
-### Regexp
 Source: https://learn.microsoft.com/en-us/visualstudio/ide/using-regular-expressions-in-visual-studio?view=vs-2022
 
 Characters which work as I'd expect:
