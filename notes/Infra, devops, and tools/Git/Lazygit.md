@@ -1,13 +1,12 @@
 ### Commit
 Files panel -> `Space` to stage/unstage.
 `c` -> commit message -> `Enter`
+Can select + `Enter` a specific file, then select exactly what diffs you want to commit
 
 ### Push
 Commits panel -> `P`
 
 ### Branching
-
-Branch panel
 `n` = create new branch
 
 ### Merging
@@ -21,10 +20,6 @@ Highlight master
 ### Switch branch
 
 Branch panel -> select branch -> `Space`
-
-### Navigating around panels
-
-`0, 1, 2, 3, 4, 5` - D'OH!
 
 ### Seeing file history / commits by a person
 Go to commit window -> Ctrl+S -> Search pattern -> Voila!
