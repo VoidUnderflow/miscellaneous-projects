@@ -95,3 +95,7 @@ https://github.com/github/codeql-action - codeQL as an additional GHA in CI
 - https://repository.root-me.org/R%C3%A9seau/EN%20-%20Practical%20packet%20analysis%20-%20Wireshark.pdf
 - https://github.com/0xbharath/art-of-packet-crafting-with-scapy
 - https://www.practicalnetworking.net/
+
+### Flags
+- https://openfeature.dev/ -> implement specification to avoid vendor lock-in.
+- https://launchdarkly.com/ -> one such vendor
